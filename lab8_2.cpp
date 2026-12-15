@@ -1,18 +1,30 @@
-//Dialog of the first example is given below.
+#include <iostream>
+#include <string>
 
-/*
-Fahsai: Sawadee ka...Can you tell me your name?
-?????: Luke Skywalker
-Fahsai: Wow!!! Luke Skywalker is a really cool name.
-Fahsai: I think you are an Engineering student. What is your student ID?
-Luke Skywalker: 590610999
-Fahsai: I think you may be GEAR 47. I have a free movie ticket for you.
-Fahsai: Let's go to the cinema together!!!
-Fahsai: What movie do you want to watch?
-Luke Skywalker: Star Wars VII
-Fahsai: So....which day are you free to go with me?
-Luke Skywalker: Next Monday
-Fahsai: Next Monday....that is OK!!! I'm looking forward to watching Star Wars VII with you.
-Luke Skywalker: May the Force be with you krub
-Fahsai: 555+ see you Next Monday. Bye Bye \(^ ^)/
-*/
+using namespace std;
+
+int main(){
+    string name1 = "Fahsai", username, studentid, movie, day, quote;
+    
+    cout << name1 << ": Sawadee ka...Can you tell me your name?" << endl;
+    cout << "?????: ";
+    getline(cin, username);
+    cout << name1 << ": Wow!!! " << username << " is a really cool name." << endl;
+    cout << name1 << ": I think you are an Engineering student. What is your student ID?" << endl;
+    cout << username << ": ";
+    getline(cin, studentid);
+    cout << name1 << ": I think you may be GEAR " << (studentid[0] - '1')*10 + (studentid[1] - '2') << ". I have a free movie ticket for you." << endl;
+    cout << name1 << ": Let's go to the cinema together!!!" << endl;
+    cout << name1 << ": What movie do you want to watch?" << endl;
+    cout << username << ": ";
+    getline(cin, movie);
+    cout << name1 << ": So....which day are you free to go with me?" << endl;
+    cout << username << ": ";
+    getline(cin, day);
+    cout << name1 << ": " << day << "....that is OK!!! I'm looking forward to watching " << movie << " with you." << endl;
+    cout << username << ": ";
+    getline(cin, quote);
+    cout << name1 << ": 555+ see you " << day << ". Bye Bye \\(^ ^)/" << endl;
+    
+    
+}
